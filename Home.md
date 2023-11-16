@@ -1,5 +1,5 @@
-# Welcome to the public-test wiki!
-
+# Get started
+## Wiki process
 ```mermaid
 flowchart TD
     
